@@ -1,21 +1,22 @@
 {
-  "name": "xrpl-wallet-kit",
+  "name": "awesome-xrpl-wallet-kit",
   "repository": {
     "type": "git",
-    "url": "https://github.com/garantor/xrpl-wallet-kit"
+    "url": "https://github.com/garantor/awesome-xrpl-wallet-kit"
   },
-  "version": "0.1.29",
+  "version": "0.1.37",
   "main": "dist/cjs/index.js",
   "module": "dist/esm/index.js",
-  "types": "types/cjs/index.d.ts",
+  "types": "types/index.d.ts",
   "description": "",
   "scripts": {
     "build": "rm -rf dist/ && prettier --write src/ && npm run build:esm && npm run build:cjs",
-    "build:esm": "tsc",
+    "build:esm": "tsc --project tsconfig.json",
     "build:cjs": "tsc --module CommonJS --outDir dist/cjs"
   },
   "files": [
-    "dist"
+    "dist",
+    "types"
   ],
   "author": "Afo",
   "license": "MIT",

@@ -13,7 +13,7 @@ export async function xummInit(apiKey: string): Promise<{
 
 export async function signedXummTransaction(
   xummInstance: Xumm,
-  transaction: any
+  transaction: any,
 ): Promise<any | undefined> {
   let signTx = await xummInstance.payload?.createAndSubscribe(transaction);
   openPopWindow(signTx!.created.next.always, 500, 500);

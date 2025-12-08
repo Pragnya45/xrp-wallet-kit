@@ -1,20 +1,21 @@
 {
   "compilerOptions": {
-      "allowSyntheticDefaultImports": true,
-      "declaration": true,
-      "esModuleInterop": true,
-      "jsx": "react",
-      "lib": ["es5", "es2015", "es2016", "dom", "esnext"],
-      "types": ["node"],
-      "module": "es2015",
-      "moduleResolution": "node",
-      "noImplicitAny": true,
-      "noUnusedLocals": true,
-      "outDir": "dist/esm",
-      "sourceMap": true,
-      "strict": true,
-      "target": "es6",
-      "skipLibCheck": true,
+    "allowSyntheticDefaultImports": true,
+    "declaration": true,
+    "declarationDir": "types",
+    "esModuleInterop": true,
+    "jsx": "react",
+    "lib": ["es5", "es2015", "es2016", "dom", "esnext"],
+    "types": ["node"],
+    "module": "ESNext",
+    "moduleResolution": "node",
+    "noImplicitAny": false,
+    "noUnusedLocals": false,
+    "outDir": "dist/esm",
+    "sourceMap": true,
+    "strict": false,
+    "target": "es6",
+    "skipLibCheck": true
   },
-  "include": ["src/**/*.ts", "src/**/*.tsx", "types/**/*.ts"]
+  "include": ["src"]
 }
